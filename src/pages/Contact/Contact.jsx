@@ -14,6 +14,7 @@ import {
   ContactWrapper,
   DownloadButton,
   IconButton,
+  SubmitButton,
 } from "./Contact.styled";
 
 export const Contact = () => {
@@ -22,7 +23,7 @@ export const Contact = () => {
     <Page header="Contact">
       <ContactWrapper>
         <ContactForm
-          action="https://formspree.io/f/mbjbvlpv"
+          action="https://formspree.io/f/mjknpayo"
           method="POST"
           name="contact"
           id="contactform"
@@ -54,11 +55,24 @@ export const Contact = () => {
             }}
             value={form.message}
           />
+          <SubmitButton
+            disabled={
+              form.email.length <= 0 ||
+              form.name.length <= 0 ||
+              form.message.length <= 0
+            }
+            onClick={(e) => {
+              e.preventDefault();
+              document.forms["contact"].submit();
+            }}
+          >
+            Submit
+          </SubmitButton>
         </ContactForm>
         <div className="buttons">
           <div className="socials">
             <a
-              href="https://www.linkedin.com/in/teshankraut/"
+              href="https://www.linkedin.com/in/hriday-shah03"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -67,14 +81,14 @@ export const Contact = () => {
               </IconButton>
             </a>
 
-            <a href="mailto:teshank.2137@gamil.com">
+            <a href="mailto:shah.hriday03@gmail.com">
               <IconButton bg={green}>
                 <AiOutlineMail size={40} />
               </IconButton>
             </a>
 
             <a
-              href="https://github.com/teshank2137"
+              href="https://github.com/Hriday-2010"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -84,7 +98,7 @@ export const Contact = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/1zp5khZY8XGJllzt2D8K0K47yqEk_Lkj5/view?usp=sharing"
+              href="https://drive.google.com/file/d/1J8xwSqo1_xK4Bp3jRHaBn8HJVvGF4F82/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -94,18 +108,6 @@ export const Contact = () => {
               </DownloadButton>
             </a>
           </div>
-          <Button
-            disabled={
-              form.email.length <= 0 ||
-              form.name.length <= 0 ||
-              form.message.length <= 0
-            }
-            onClick={() => {
-              document.forms["contact"].submit();
-            }}
-          >
-            Submit
-          </Button>
         </div>
       </ContactWrapper>
     </Page>

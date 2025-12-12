@@ -34,7 +34,15 @@ export const Text = styled.aside`
 export const SkillsWrapper = styled.aside`
   grid-column: 7/ 13;
   width: 100%;
+  height: 100%;
+  min-height: 80vh;
+  align-self: center; /* Vertical alignment in Grid */
+  display: flex;
+  align-items: center; /* Center canvas inside */
+  justify-content: center;
+  
   @media screen and (max-width: 720px) {
     grid-column: 1 / 7;
+    min-height: 50vh;
   }
 `;

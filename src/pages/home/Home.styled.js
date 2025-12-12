@@ -7,16 +7,37 @@ export const HomeWrapper = styled.main`
   height: 100vh;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 1rem;
+  padding-bottom: 8rem;
+  box-sizing: border-box;
+
   @media screen and (max-width: 920px) {
-    grid-template-rows: 1fr 1fr;
+    display: flex; /* Stack via flex/absolute */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 0;
+    position: relative; /* Context for absolute children */
   }
 `;
 
 export const DogContainer = styled.aside`
   grid-column: 8/13;
+  align-self: center; 
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   @media screen and (max-width: 920px) {
-    grid-column: 1/ 13;
-    align-self: start;
+    grid-column: unset;
+    position: absolute; /* Overlap background */
+    top: -15%; 
+    left: 0; right: 0; bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* Behind */
+    opacity: 0.6 !important; /* Slight opacity reduction */
+    pointer-events: none; /* Let text be clickable if needed */
   }
 `;
 
@@ -26,15 +47,22 @@ export const TextContainer = styled.section`
   flex-direction: column;
   gap: 2rem;
   justify-content: center;
+  align-self: center;
+  z-index: 10; /* Top Layer */
+  
   @media screen and (max-width: 1204px) {
     gap: 2.5rem;
   }
   @media screen and (max-width: 920px) {
-    grid-column: 1/ 13;
-    align-self: end;
+    grid-column: unset;
+    position: relative; 
+    z-index: 10;
     padding-inline: 1rem;
     justify-self: center;
     align-self: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
   }
   @media screen and (max-width: 480px) {
     gap: 1.5rem;
@@ -55,7 +83,7 @@ export const Name = styled.h1`
   }
 
   @media screen and (max-width: 480px) {
-    font-size: ${typeScale.headline};
+    font-size: 3.8rem;
     text-align: center;
   }
 `;
@@ -102,7 +130,9 @@ export const Position = styled(PageHeaderStyled)`
   position: relative;
   color: ${blue["50"]};
   cursor: default;
+  font-size: 2.5rem !important; /* Smaller size for subtitle */
   .text {
+    white-space: nowrap;
     span {
       display: inline-block;
       will-change: transform;

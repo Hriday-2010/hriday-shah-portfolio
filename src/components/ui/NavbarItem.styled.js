@@ -4,22 +4,24 @@ import { blue, typeScale } from "../../utils";
 export const NavbarItem = styled.a`
   font-size: ${typeScale.text};
   font-weight: semibold;
-  color: #fff4;
-  transition: all 0.2 ease-out;
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease-out;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   position: relative;
   user-select: none;
-  text-transform: capitalize;
+  
   .dot {
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
     background-color: ${blue["60"]};
+    box-shadow: 0 0 10px ${blue["60"]};
     border-radius: 50%;
     position: absolute;
-    bottom: -10px;
+    bottom: -12px;
     left: 50%;
     transform: translateX(-50%);
   }

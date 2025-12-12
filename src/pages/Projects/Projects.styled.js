@@ -1,24 +1,19 @@
-import styled from "styled-components";
+import styled, { keyframes } from "styled-components";
+
+const scroll = keyframes`
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } 
+  /* Moves halfway because we will duplicate content x2. 
+     If we used -100% it would run out of items before looping. 
+     With 2 sets, moving -50% (width of 1 set) seamlessly loops to the start of the 2nd set (which looks like start of 1st). */
+`;
 
 export const ProjectContainer = styled.section`
   grid-column: 1/ 13;
   width: 100%;
-  transition: transform 1s cubic-bezier(0.46, 0.35, 0, 1.27);
   align-self: center;
-  .wrapper {
-    scroll-behavior: smooth;
-    flex-shrink: 0;
-    display: flex;
-    overflow-x: auto;
-    justify-content: start;
-    align-items: center;
-    overflow-y: hidden;
-    padding-inline-end: 2rem;
-    background: linear-gradient(180deg);
-    &::-webkit-scrollbar {
-      display: none;
-    }
-  }
+  /* overflow hidden handled by marquee component */
+  
   @media screen and (max-width: 720px) {
     grid-column: 1 / 7;
   }

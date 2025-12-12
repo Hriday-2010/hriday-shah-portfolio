@@ -1,45 +1,56 @@
-import genio from "../assets/images/genio.jpeg";
-import draic from "../assets/images/image2.png";
-import rbl from "../assets/images/RBL.png";
-import stealth from "../assets/images/stealth.jpeg";
+import nupeak from "../assets/images/Nupeak.png";
+import walk from "../assets/images/WALK.webp";
+import awarathon from "../assets/images/Awarathon.jpeg";
+import dubsync from "../assets/images/dubsync_ai.png";
+import csi from "../assets/images/CSI.png";
 
-import { blue, green, pink, yellow } from "../utils";
+import { blue, green, pink, yellow, purple } from "../utils";
 
 export const experiences = [
   {
-    logo: stealth,
-    name: "Stealth Startup",
-    joined: "Sept'22",
-    end: "Feb'23",
-    title: "Full Stack Developer",
-    bio: "Utilized ExpressJS for backend authentication and rate limitation. The frontend ReactJS code was optimized, eliminating re-renders to enhance performance and user experience. A ReactJS and ExpressJS-based admin panel was developed for data visualization and transaction management.",
+    logo: nupeak,
+    name: "Nupeak",
+    joined: "Nov'25",
+    end: "Present",
+    title: "SAS Trainee – AML Department",
+    bio: "Developed and optimized SAS data processes and dashboards to support anti-money-laundering investigations and operational reporting, enabling faster and more accurate financial risk analysis.",
     color: blue,
   },
   {
-    logo: rbl,
-    name: "RBL Bank",
-    joined: "June'22",
-    end: "July'22",
-    title: "Summer Intern",
-    bio: "Brainstormed various ideas with mentors and teammates for MoBank app. Developed HR portal backend using Django",
+    logo: walk,
+    name: "W.A.L.K",
+    joined: "May'24",
+    end: "Nov'25",
+    title: "Project Founder",
+    bio: "Led the development of an AI-driven biomedical device for drop-foot rehabilitation, improving patient gait outcomes by 25%. Handled machine learning, AI development, prototype design, and end-to-end project execution.",
     color: green,
   },
   {
-    logo: genio,
-    name: "GenioBits",
-    joined: "Dec'21",
-    end: "Mar'22",
-    title: "Full Stack Developer",
-    bio: "Worked on various projects from basic static sites to dynamic complex websites using ReactJS, Built Rest API's for various use cases",
+    logo: awarathon,
+    name: "Awarathon",
+    joined: "Sept'23",
+    end: "Dec'23",
+    title: "Data Science & Machine Learning Intern",
+    bio: "Optimized data pipelines to improve processing speed by 10%, developed ML models increasing predictive accuracy by 20% on financial datasets, and applied NLP & LLMs for financial sentiment analysis and investment insights.",
     color: yellow,
   },
   {
-    logo: draic,
-    name: "DRAIC",
-    joined: "Sept'19",
-    end: "Jan'22",
-    title: "Team Member",
-    bio: "In D.Y. Patil Robotics and A.I. club we developed collaborative skills. Built amazing projects and brainstormed on various problem statements",
+    logo: dubsync,
+    name: "Dubsync.ai",
+    joined: "Apr'23",
+    end: "July'23",
+    title: "R&D Intern",
+    bio: "Engineered deep learning models for audio-video processing, increasing efficiency by 10%, and improved lip-sync and video generation accuracy by 15% through AI-driven research.",
     color: pink,
   },
+  {
+    logo: csi,
+    name: "Computer Society of India",
+    joined: "Aug'21",
+    end: "July'22",
+    title: "Co-Leader, Technical Department",
+    bio: "Led development of a 500+ student membership and project portal, automating operations and improving efficiency by 30%. Built Power BI dashboards to analyze event participation and improve event success rates by 20%.",
+    color: purple,
+  },
 ];
+
